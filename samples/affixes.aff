@@ -1,0 +1,23 @@
+# Flag and morphological aliases
+AF 2 # number of aliases
+AF AB # 1
+AF A # 2
+AM 2
+AM po:noun is:plur
+AM po:verb
+
+# Prefixes
+PFX A Y 2
+PFX A 0 re .
+PFX A 0 un/B . ds:un
+
+# Suffixes
+SFX B Y 4
+SFX B 0 ed [^y]
+SFX B y ied y # try -> tried
+SFX B e ing/A [^eio]e is:gerund ts:ing
+SFX B 0 0 .
+
+# Separated by tabs
+SFX	C	N	1
+SFX	C	0	s/AB	[^sx]	po:noun

@@ -1,0 +1,89 @@
+>BREAK 3
+#^^^^^ keyword
+#      ^ constant.numeric
+>BREAK -
+#^^^^^ keyword
+#      ^ constant.regexp
+>BREAK ^-
+#^^^^^ keyword
+#      ^^ constant.regexp
+>BREAK -$
+#^^^^^ keyword
+#      ^^ constant.regexp
+>
+>COMPOUNDRULE 3
+#^^^^^^^^^^^^ keyword
+>COMPOUNDRULE n*1t
+#^^^^^^^^^^^^ keyword
+>COMPOUNDRULE #*0{
+#^^^^^^^^^^^^ keyword
+#             ^^^^ comment.line
+>COMPOUNDRULE (aa)?(bb)*
+#^^^^^^^^^^^^ keyword
+>
+>COMPOUNDMIN 2
+#^^^^^^^^^^^ keyword
+#            ^ constant.numeric
+>COMPOUNDWORDMAX 3
+#^^^^^^^^^^^^^^^ keyword
+#                ^ constant.numeric
+>COMPOUNDFLAG A
+#^^^^^^^^^^^^ keyword
+#             ^ variable
+>COMPOUNDBEGIN B
+#^^^^^^^^^^^^^ keyword
+#              ^ variable
+>COMPOUNDMIDDLE M
+#^^^^^^^^^^^^^^ keyword
+#               ^ variable
+>COMPOUNDEND E
+#^^^^^^^^^^^ keyword
+#            ^ variable
+>COMPOUNDROOT R
+>ONLYINCOMPOUND O
+#^^^^^^^^^^^^^^ keyword
+#               ^ variable
+>COMPOUNDPERMITFLAG P
+#^^^^^^^^^^^^^^^^^^ keyword
+#                   ^ variable
+>COMPOUNDFORBIDFLAG F # comment
+#^^^^^^^^^^^^^^^^^^ keyword
+#                   ^ variable
+#                     ^^^^^^^^^ comment.line
+>COMPOUNDMORESUFFIXES
+>COMPOUNDSYLLABLE 6 aáeéiíoóuú
+>SYLLABLENUM klmc
+>FORCEUCASE U
+#^^^^^^^^^^ keyword
+>
+>CHECKCOMPOUNDDUP
+#^^^^^^^^^^^^^^^^ keyword
+>CHECKCOMPOUNDREP
+#^^^^^^^^^^^^^^^^ keyword
+>CHECKCOMPOUNDCASE
+#^^^^^^^^^^^^^^^^^ keyword
+>CHECKCOMPOUNDTRIPLE
+#^^^^^^^^^^^^^^^^^^^ keyword
+>SIMPLIFIEDTRIPLE
+#^^^^^^^^^^^^^^^^ keyword
+>CHECKNUM
+>
+>CHECKCOMPOUNDPATTERN 3
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ constant.numeric
+>CHECKCOMPOUNDPATTERN o b
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ string
+#                       ^ string
+>CHECKCOMPOUNDPATTERN o/X b/Y
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ string
+#                      ^ keyword.operator
+#                       ^ variable
+#                         ^ string
+#                          ^ keyword.operator
+#                           ^ variable
+>CHECKCOMPOUNDPATTERN o b z
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ string
+#                       ^ string
