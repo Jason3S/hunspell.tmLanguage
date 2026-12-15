@@ -18,6 +18,11 @@ SFX B y ied y # try -> tried
 SFX B e ing/A [^eio]e is:gerund ts:ing
 SFX B 0 0 .
 
+# Without a condition, or with only flags as the affix
+SFX D Y 2
+SFX D 0 s
+SFX D 0 /A .
+
 # Separated by tabs
 SFX	C	N	1
 SFX	C	0	s/AB	[^sx]	po:noun

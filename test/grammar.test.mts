@@ -1,5 +1,5 @@
 // Nothing in this file is specific to one repository, so that other grammar repositories can use it unchanged.
-// `grammars.json` names this repository's grammar for each sample file extension.
+// The file `grammars.json` names this repository's grammar for each sample file extension.
 
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -51,6 +51,7 @@ async function loadGrammar(path: string): Promise<IGrammar> {
 
 /**
  * Show the scopes of each piece of text on the lines below it.
+ *
  * The grammar's own scope is left out, so text without a marker has no highlighting.
  */
 function annotateScopes(grammar: IGrammar, text: string): string {

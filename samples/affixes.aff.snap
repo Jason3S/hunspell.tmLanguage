@@ -86,6 +86,26 @@
 #        ^ string
 #          ^ constant.regexp
 >
+># Without a condition, or with only flags as the affix
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>SFX D Y 2
+#^^^ keyword
+#    ^ variable
+#      ^ constant
+#        ^ constant.numeric
+>SFX D 0 s
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^ string
+>SFX D 0 /A .
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^ keyword.operator
+#         ^ variable
+#           ^ constant.regexp
+>
 ># Separated by tabs
 #^^^^^^^^^^^^^^^^^^^ comment.line
 >SFX	C	N	1
