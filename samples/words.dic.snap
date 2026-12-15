@@ -1,0 +1,46 @@
+>15
+#^^ constant.numeric
+>hello
+#^^^^^ string
+>try/B
+#^^^ string
+#   ^ keyword.operator
+#    ^ variable
+>work/AB
+#^^^^ string
+#    ^ keyword.operator
+#     ^^ variable
+>pine/12,34
+#^^^^ string
+#    ^ keyword.operator
+#     ^^^^^ variable
+>a lot
+#^ string
+>in spite/A
+#^^ string
+>km\/h
+#^^^ string
+#   ^ keyword.operator
+#    ^ variable
+>km\/h/A
+#^^^ string
+#   ^ keyword.operator
+#    ^^^ variable
+>/etc
+>/etc/A
+>1984
+#^^^^ constant.numeric
+>1984/A
+#^^^^ string
+#    ^ keyword.operator
+#     ^ variable
+>sheep po:noun
+#^^^^^ string
+>drink/B po:verb al:drank al:drunk
+#^^^^^ string
+#     ^ keyword.operator
+#      ^ variable
+>mouse/A	po:noun	al:mice
+#^^^^^ string
+#     ^ keyword.operator
+#      ^ variable

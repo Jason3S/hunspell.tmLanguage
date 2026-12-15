@@ -1,0 +1,123 @@
+># Flag and morphological aliases
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>AF 2 # number of aliases
+#^^ keyword
+#   ^ constant.numeric
+#     ^^^^^^^^^^^^^^^^^^^ comment.line
+>AF AB # 1
+#^^ keyword
+#   ^^ variable
+#      ^^^ comment.line
+>AF A # 2
+#^^ keyword
+#   ^ variable
+#     ^^^ comment.line
+>AM 2
+#^^ keyword
+#   ^ constant.numeric
+>AM po:noun is:plur
+#^^ keyword
+#   ^^ keyword.control
+#     ^ keyword.operator
+#      ^^^^ string
+#           ^^ keyword.control
+#             ^ keyword.operator
+#              ^^^^ string
+>AM po:verb
+#^^ keyword
+#   ^^ keyword.control
+#     ^ keyword.operator
+#      ^^^^ string
+>
+># Prefixes
+#^^^^^^^^^^ comment.line
+>PFX A Y 2
+#^^^ keyword
+#    ^ variable
+#      ^ constant
+#        ^ constant.numeric
+>PFX A 0 re .
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^^ string
+#           ^ constant.regexp
+>PFX A 0 un/B . ds:un
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^^ string
+#          ^ keyword.operator
+#           ^ variable
+#             ^ constant.regexp
+>
+># Suffixes
+#^^^^^^^^^^ comment.line
+>SFX B Y 4
+#^^^ keyword
+#    ^ variable
+#      ^ constant
+#        ^ constant.numeric
+>SFX B 0 ed [^y]
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^^ string
+#           ^^^^ constant.regexp
+>SFX B y ied y # try -> tried
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^^^ string
+#            ^ constant.regexp
+#              ^^^^^^^^^^^^^^ comment.line
+>SFX B e ing/A [^eio]e is:gerund ts:ing
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^^^ string
+#           ^ keyword.operator
+#            ^ variable
+#              ^^^^^^^ constant.regexp
+>SFX B 0 0 .
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^ string
+#          ^ constant.regexp
+>
+># Without a condition, or with only flags as the affix
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>SFX D Y 2
+#^^^ keyword
+#    ^ variable
+#      ^ constant
+#        ^ constant.numeric
+>SFX D 0 s
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^ string
+>SFX D 0 /A .
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^ keyword.operator
+#         ^ variable
+#           ^ constant.regexp
+>
+># Separated by tabs
+#^^^^^^^^^^^^^^^^^^^ comment.line
+>SFX	C	N	1
+#^^^ keyword
+#   	^ variable
+#   	 	^ constant
+#   	 	 	^ constant.numeric
+>SFX	C	0	s/AB	[^sx]	po:noun
+#^^^ keyword
+#   	^ variable
+#   	 	^ string
+#   	 	 	^ string
+#   	 	 	 ^ keyword.operator
+#   	 	 	  ^^ variable
+#   	 	 	    	^^^^^ constant.regexp

@@ -1,0 +1,52 @@
+# Options that apply to the whole dictionary
+SET UTF-8
+FLAG UTF-8
+LANG en_US
+VERSION 1.0
+COMPLEXPREFIXES
+IGNORE '
+WORDCHARS 0123456789'
+FULLSTRIP
+CHECKSHARPS
+
+# Suggestions
+KEY qwertyuiop|asdfghjkl|zxcvbnm
+TRY esianrtolcdugmphbyfvkwz # the most common letters first
+NOSUGGEST !
+NONGRAMSUGGEST ~
+MAXCPDSUGS 3
+MAXNGRAMSUGS 4
+MAXDIFF 5
+ONLYMAXDIFF
+NOSPLITSUGS
+SUGSWITHDOTS
+WARN W
+FORBIDWARN
+
+REP 4
+REP f ph
+REP ^alot$ a_lot
+REP tion$ shun
+REP 1 one
+
+MAP 2
+MAP aáà
+MAP ß(ss)
+
+PHONE 2
+PHONE AH(AEIOUY)-^ *H
+PHONE GH _
+
+# Flags with a special meaning
+CIRCUMFIX X
+FORBIDDENWORD *
+KEEPCASE K
+NEEDAFFIX N
+SUBSTANDARD S
+LEMMA_PRESENT L
+PSEUDOROOT P
+
+ICONV 1
+ICONV ’ '
+OCONV 1
+OCONV ' ’
