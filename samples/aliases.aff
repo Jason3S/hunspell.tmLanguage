@@ -1,0 +1,13 @@
+# With aliases, the flags after a slash and the fields are line numbers
+FLAG num
+AF 3 # number of aliases
+AF 101,102 # 1
+AF 101 # 2
+AF 102
+AM 2
+AM po:noun is:plur
+AM po:verb # 2
+
+SFX 101 Y 2
+SFX 101 0 s/3 . 1
+SFX 101 0 ed . 2 # comment

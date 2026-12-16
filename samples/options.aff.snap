@@ -9,8 +9,11 @@
 >LANG en_US
 #^^^^ keyword
 #     ^^^^^ string
->VERSION 1.0
+>VERSION 1.0 (2026-12-16) #7
+#^^^^^^^ keyword
+#        ^^^^^^^^^^^^^^^^^^^ string
 >COMPLEXPREFIXES
+#^^^^^^^^^^^^^^^ keyword
 >IGNORE '
 #^^^^^^ keyword
 #       ^ string
@@ -20,6 +23,7 @@
 >FULLSTRIP
 #^^^^^^^^^ keyword
 >CHECKSHARPS
+#^^^^^^^^^^^ keyword
 >
 ># Suggestions
 #^^^^^^^^^^^^^ comment.line
@@ -34,26 +38,33 @@
 #^^^^^^^^^ keyword
 #          ^ variable
 >NONGRAMSUGGEST ~
+#^^^^^^^^^^^^^^ keyword
+#               ^ variable
 >MAXCPDSUGS 3
 #^^^^^^^^^^ keyword
+#           ^ constant.numeric
 >MAXNGRAMSUGS 4
 #^^^^^^^^^^^^ keyword
 #             ^ constant.numeric
 >MAXDIFF 5
 #^^^^^^^ keyword
+#        ^ constant.numeric
 >ONLYMAXDIFF
 #^^^^^^^^^^^ keyword
 >NOSPLITSUGS
 #^^^^^^^^^^^ keyword
 >SUGSWITHDOTS
+#^^^^^^^^^^^^ keyword
 >WARN W
 #^^^^ keyword
 #     ^ variable
 >FORBIDWARN
+#^^^^^^^^^^ keyword
 >
->REP 4
+>REP 4 # number of replacements
 #^^^ keyword
 #    ^ constant.numeric
+#      ^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
 >REP f ph
 #^^^ keyword
 #    ^ string
@@ -71,7 +82,7 @@
 #    ^ string
 #      ^^^ string
 >
->MAP 2
+>MAP 3
 #^^^ keyword
 #    ^ constant.numeric
 >MAP aáà
@@ -80,10 +91,21 @@
 >MAP ß(ss)
 #^^^ keyword
 #    ^^^^^ string
+>MAP 1¹
+#^^^ keyword
+#    ^^ string
 >
 >PHONE 2
+#^^^^^ keyword
+#      ^ constant.numeric
 >PHONE AH(AEIOUY)-^ *H
+#^^^^^ keyword
+#      ^^^^^^^^^^^^ string
+#                   ^^ string
 >PHONE GH _
+#^^^^^ keyword
+#      ^^ string
+#         ^ string
 >
 ># Flags with a special meaning
 #^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
@@ -103,7 +125,11 @@
 #^^^^^^^^^^^ keyword
 #            ^ variable
 >LEMMA_PRESENT L
+#^^^^^^^^^^^^^ keyword
+#              ^ variable
 >PSEUDOROOT P
+#^^^^^^^^^^ keyword
+#           ^ variable
 >
 >ICONV 1
 #^^^^^ keyword

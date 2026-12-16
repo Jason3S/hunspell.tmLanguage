@@ -1,11 +1,3 @@
-# Flag and morphological aliases
-AF 2 # number of aliases
-AF AB # 1
-AF A # 2
-AM 2
-AM po:noun is:plur
-AM po:verb
-
 # Prefixes
 PFX A Y 2
 PFX A 0 re .
