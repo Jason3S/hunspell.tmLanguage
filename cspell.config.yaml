@@ -1,0 +1,14 @@
+version: '0.2'
+language: en
+useGitignore: true
+dictionaryDefinitions:
+  - name: hunspell
+    path: ./.cspell/hunspell.txt
+    addWords: true
+dictionaries:
+  - hunspell
+ignorePaths:
+  - .gitignore
+  - CHANGELOG.md
+  - package-lock.json
+  - samples # Test data with made-up words

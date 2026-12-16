@@ -1,6 +1,8 @@
 // Nothing in this file is specific to one repository, so that other grammar repositories can use it unchanged.
 // The file `grammars.json` names this repository's grammar for each sample file extension.
 
+// cspell:ignore onig
+
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { extname, join } from 'node:path';
