@@ -162,6 +162,6 @@
 #	^^^ keyword
 #	    ^ string
 #	      ^^ string
->  WARN # comment
+>  WARN W
 #  ^^^^ keyword
 #       ^ variable
