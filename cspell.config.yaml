@@ -7,9 +7,6 @@ dictionaryDefinitions:
     addWords: true
 dictionaries:
   - hunspell
-  - typescript
-  - node
-  - npm
 ignorePaths:
   - .gitignore
   - CHANGELOG.md
