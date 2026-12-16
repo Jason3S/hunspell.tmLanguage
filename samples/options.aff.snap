@@ -152,3 +152,10 @@
 #^^^^^^^ keyword
 >WARN
 #^^^^ keyword
+>
+># Hunspell ignores indented options
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>  SET UTF-8
+>	REP f ph
+>  WARN # comment
+#       ^^^^^^^^^ comment.line

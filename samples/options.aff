@@ -55,3 +55,8 @@ OCONV ' ’
 # Highlighted before the value is typed
 MAXDIFF
 WARN
+
+# Hunspell ignores indented options
+  SET UTF-8
+	REP f ph
+  WARN # comment
