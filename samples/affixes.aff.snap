@@ -102,3 +102,30 @@
 #   	 	 	    	     	^^ keyword.control
 #   	 	 	    	     	  ^ keyword.operator
 #   	 	 	    	     	   ^^^^ string
+>
+># Only a number on its own is a count, and only a separate # starts a comment
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>SFX E Y 2
+#^^^ keyword
+#    ^ variable
+#      ^ constant
+#        ^ constant.numeric
+>SFX E Y 1's .
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^^^ string
+#            ^ constant.regexp
+>SFX E 0 s . ts:a#b is:x # comment
+#^^^ keyword
+#    ^ variable
+#      ^ string
+#        ^ string
+#          ^ constant.regexp
+#            ^^ keyword.control
+#              ^ keyword.operator
+#               ^^^ string
+#                   ^^ keyword.control
+#                     ^ keyword.operator
+#                      ^ string
+#                        ^^^^^^^^^ comment.line

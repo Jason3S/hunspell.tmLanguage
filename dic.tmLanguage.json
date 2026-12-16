@@ -9,8 +9,8 @@
             "name": "constant.numeric"
         },
         "word": {
-            "comment": "A word can contain spaces, start with a slash, and contain \\/. It ends at a slash, a tab, or a field such as po:noun",
-            "match": "^((?!\\t)(?:\\\\/|.)(?:(?![ \\t]+[^ \\t]{2}:)(?:\\\\/|[^/\\t\\r\\n]))*)(?:(/)(\\S+))?",
+            "comment": "A word can contain spaces and \\/, and can start with a slash. It ends at a slash, a tab, or a field. A field has a two-character name, such as po:noun",
+            "match": "^((?!\\t)(?:\\\\/|.)(?:(?!(?<![ \\t])[ \\t]+[^ \\t]{2}:)(?:\\\\/|[^/\\t\\r\\n]))*)(?:(/)(\\S+))?",
             "captures": {
                 "1": { "name": "string" },
                 "2": { "name": "keyword.operator" },

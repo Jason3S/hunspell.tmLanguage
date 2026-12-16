@@ -18,3 +18,8 @@ SFX D 0 /A .
 # Separated by tabs
 SFX	C	N	1
 SFX	C	0	s/AB	[^sx]	po:noun
+
+# Only a number on its own is a count, and only a separate # starts a comment
+SFX E Y 2
+SFX E Y 1's .
+SFX E 0 s . ts:a#b is:x # comment

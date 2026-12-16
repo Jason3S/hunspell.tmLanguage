@@ -66,3 +66,12 @@
 #       	       	^^ keyword.control
 #       	       	  ^ keyword.operator
 #       	       	   ^^^^ string
+>two  po:noun
+#^^^ string
+#     ^^ keyword.control
+#       ^ keyword.operator
+#        ^^^^ string
+>  po:noun
+#^^^^^^^^^ string
+>x abc:d
+#^^^^^^^ string

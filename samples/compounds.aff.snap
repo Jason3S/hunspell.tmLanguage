@@ -61,6 +61,11 @@
 #^^^^^^^^^^^^^^^^ keyword
 #                 ^ constant.numeric
 #                   ^^^^^^^^^^ string
+>COMPOUNDSYLLABLE 6 a#b # comment
+#^^^^^^^^^^^^^^^^ keyword
+#                 ^ constant.numeric
+#                   ^^^ string
+#                       ^^^^^^^^^ comment.line
 >SYLLABLENUM klmc
 #^^^^^^^^^^^ keyword
 #            ^^^^ variable
@@ -81,9 +86,10 @@
 >CHECKNUM
 #^^^^^^^^ keyword
 >
->CHECKCOMPOUNDPATTERN 3
+>CHECKCOMPOUNDPATTERN 5 # number of patterns
 #^^^^^^^^^^^^^^^^^^^^ keyword
 #                     ^ constant.numeric
+#                       ^^^^^^^^^^^^^^^^^^^^ comment.line
 >CHECKCOMPOUNDPATTERN o b
 #^^^^^^^^^^^^^^^^^^^^ keyword
 #                     ^ string
@@ -101,3 +107,12 @@
 #                     ^ string
 #                       ^ string
 #                         ^ string
+>CHECKCOMPOUNDPATTERN 0 b
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ string
+#                       ^ string
+>CHECKCOMPOUNDPATTERN o b # comment
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ string
+#                       ^ string
+#                         ^^^^^^^^^ comment.line

@@ -18,7 +18,7 @@
 >AF 102
 #^^ keyword
 #   ^^^ constant.numeric
->AM 2
+>AM 4
 #^^ keyword
 #   ^ constant.numeric
 >AM po:noun is:plur
@@ -35,6 +35,17 @@
 #     ^ keyword.operator
 #      ^^^^ string
 #           ^^^ comment.line
+>AM 2-3 po:noun
+#^^ keyword
+#       ^^ keyword.control
+#         ^ keyword.operator
+#          ^^^^ string
+>AM po:a#b # 4
+#^^ keyword
+#   ^^ keyword.control
+#     ^ keyword.operator
+#      ^^^ string
+#          ^^^ comment.line
 >
 >SFX 101 Y 2
 #^^^ keyword

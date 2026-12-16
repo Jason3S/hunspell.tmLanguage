@@ -15,8 +15,8 @@
             "patterns": [
                 {
                     "name": "keyword",
-                    "comment": "Options without a value",
-                    "match": "^\\s*(CHECKCOMPOUNDCASE|CHECKCOMPOUNDDUP|CHECKCOMPOUNDREP|CHECKCOMPOUNDTRIPLE|CHECKNUM|CHECKSHARPS|COMPLEXPREFIXES|COMPOUNDMORESUFFIXES|FORBIDWARN|FULLSTRIP|NOSPLITSUGS|ONLYMAXDIFF|SIMPLIFIEDTRIPLE|SUGSWITHDOTS)\\b"
+                    "comment": "Options without a value. Some options with a value are listed too, so they are highlighted before the value is typed",
+                    "match": "^\\s*(CHECKCOMPOUNDCASE|CHECKCOMPOUNDDUP|CHECKCOMPOUNDREP|CHECKCOMPOUNDTRIPLE|CHECKNUM|CHECKSHARPS|COMPLEXPREFIXES|COMPOUNDMORESUFFIXES|COMPOUNDRULE|FORBIDDENWORD|FORBIDWARN|FORCEUCASE|FULLSTRIP|MAXCPDSUGS|MAXDIFF|NOSPLITSUGS|NOSUGGEST|ONLYMAXDIFF|SIMPLIFIEDTRIPLE|SUGSWITHDOTS|WARN)\\b"
                 }
             ]
         },
@@ -145,7 +145,7 @@
         "COMPOUNDSYLLABLE": {
             "patterns": [
                 {
-                    "match": "^\\s*(COMPOUNDSYLLABLE)\\s+(\\d+)(?:\\s+([^\\s#]+))?",
+                    "match": "^\\s*(COMPOUNDSYLLABLE)\\s+(\\d+)(?:\\s+([^\\s#]\\S*))?",
                     "captures": {
                         "1": { "name": "keyword" },
                         "2": { "name": "constant.numeric" },
@@ -169,7 +169,7 @@
         "FX": {
             "patterns": [
                 {
-                    "match": "^\\s*(SFX|PFX)\\s+(\\S+)\\s+(Y|N)\\s+(\\d+)\\b",
+                    "match": "^\\s*(SFX|PFX)\\s+(\\S+)\\s+(Y|N)\\s+(\\d+)(?!\\S)",
                     "captures": {
                         "1": { "name": "keyword" },
                         "2": { "name": "variable" },
@@ -178,14 +178,15 @@
                     }
                 },
                 {
-                    "match": "^\\s*(SFX|PFX)\\s+(\\S+)\\s+(\\S+)\\s+(\\S+)(?:\\s+(\\S+)([^#\\n]*))?",
+                    "match": "^\\s*(SFX|PFX)\\s+(\\S+)\\s+(\\S+)\\s+(\\S+)(?:\\s+(\\S+)(?:\\s+(\\d+)(?!\\S)|((?:(?!\\s#)[^\\n])*)))?",
                     "captures": {
                         "1": { "name": "keyword" },
                         "2": { "name": "variable" },
                         "3": { "name": "string" },
                         "4": { "patterns": [{ "include": "#sub" }] },
                         "5": { "name": "constant.regexp" },
-                        "6": { "patterns": [{ "include": "#AM-POS" }, { "include": "#AM-alias" }] }
+                        "6": { "name": "constant.numeric" },
+                        "7": { "patterns": [{ "include": "#AM-POS" }] }
                     }
                 }
             ]
@@ -193,7 +194,7 @@
         "CHECKCOMPOUNDPATTERN": {
             "patterns": [
                 {
-                    "match": "^\\s*(CHECKCOMPOUNDPATTERN)\\s+(\\d+)(?!\\S)",
+                    "match": "^\\s*(CHECKCOMPOUNDPATTERN)\\s+(\\d+)(?=\\s*$|\\s+#)",
                     "captures": {
                         "1": { "name": "keyword" },
                         "2": { "name": "constant.numeric" }
@@ -213,14 +214,14 @@
         "AM": {
             "patterns": [
                 {
-                    "match": "^\\s*(AM)\\s+(\\d+)\\b",
+                    "match": "^\\s*(AM)\\s+(\\d+)(?!\\S)",
                     "captures": {
                         "1": { "name": "keyword" },
                         "2": { "name": "constant.numeric" }
                     }
                 },
                 {
-                    "match": "^\\s*(AM)\\s+([^#]+)",
+                    "match": "^\\s*(AM)\\s+([^\\s#](?:(?!\\s#)[^\\n])*)",
                     "captures": {
                         "1": { "name": "keyword" },
                         "2": { "patterns": [{ "include": "#AM-POS" }] }
@@ -231,22 +232,12 @@
         "AM-POS": {
             "patterns": [
                 {
-                    "match": "\\s*([^\\s:]+)([:])(\\S+)([^#]+)?",
+                    "match": "([^\\s:]+)(:)(\\S+)",
                     "captures": {
                         "1": { "name": "keyword.control" },
                         "2": { "name": "keyword.operator" },
-                        "3": { "name": "string" },
-                        "4": { "patterns": [{ "include": "#AM-POS" }] }
+                        "3": { "name": "string" }
                     }
-                }
-            ]
-        },
-        "AM-alias": {
-            "patterns": [
-                {
-                    "comment": "The number of an AM line",
-                    "match": "(?<=\\s)\\d+(?=\\s*$)",
-                    "name": "constant.numeric"
                 }
             ]
         },

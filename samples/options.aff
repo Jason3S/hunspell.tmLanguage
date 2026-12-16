@@ -51,3 +51,7 @@ ICONV 1
 ICONV ’ '
 OCONV 1
 OCONV ' ’
+
+# Highlighted before the value is typed
+MAXDIFF
+WARN

@@ -145,3 +145,10 @@
 #^^^^^ keyword
 #      ^ string
 #        ^ string
+>
+># Highlighted before the value is typed
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>MAXDIFF
+#^^^^^^^ keyword
+>WARN
+#^^^^ keyword
