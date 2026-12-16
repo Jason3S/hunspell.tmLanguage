@@ -56,7 +56,7 @@ OCONV ' ’
 MAXDIFF
 WARN
 
-# Hunspell ignores indented options
+# Options are highlighted when they are indented
   SET UTF-8
 	REP f ph
   WARN # comment

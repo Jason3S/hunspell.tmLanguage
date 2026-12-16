@@ -153,9 +153,15 @@
 >WARN
 #^^^^ keyword
 >
-># Hunspell ignores indented options
-#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+># Options are highlighted when they are indented
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
 >  SET UTF-8
+#  ^^^ keyword
+#      ^^^^^ string
 >	REP f ph
+#	^^^ keyword
+#	    ^ string
+#	      ^^ string
 >  WARN # comment
-#       ^^^^^^^^^ comment.line
+#  ^^^^ keyword
+#       ^ variable
