@@ -1,5 +1,6 @@
 {
   "name": "hunspell.tmlanguage",
+  "version": "0.0.0",
   "private": true,
   "description": "TextMate grammars for Hunspell .aff and .dic files",
   "license": "MIT",
