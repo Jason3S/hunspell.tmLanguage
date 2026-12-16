@@ -1,6 +1,6 @@
 {
   "name": "hunspell.tmlanguage",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "private": true,
   "description": "TextMate grammars for Hunspell .aff and .dic files",
   "license": "MIT",
@@ -17,6 +17,7 @@
     "node": ">=22.18.0"
   },
   "devDependencies": {
+    "@streetsidesoftware/test-each": "^1.2.0",
     "@types/node": "^24.19.5",
     "typescript": "^7.0.2",
     "vscode-oniguruma": "^2.0.1",
