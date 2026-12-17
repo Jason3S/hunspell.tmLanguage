@@ -24,7 +24,7 @@ Copy the two `.tmLanguage.json` files from the
 [latest release](https://github.com/Jason3S/hunspell.tmLanguage/releases/latest). They are in its source code archive.
 The grammars are not published to npm.
 
-To download a single file, use its release tag, such as `v1.0.0`:
+To download a single file, replace `<tag>` in this URL with a release tag, such as `v1.0.0`:
 
 ```text
 https://raw.githubusercontent.com/Jason3S/hunspell.tmLanguage/<tag>/aff.tmLanguage.json
@@ -63,13 +63,13 @@ To change a grammar or add a sample:
 
 3. Check that the changes to the `.snap` files are what you expect, and commit them with your change.
 
-Pull requests are also spell checked. Add words it should accept, such as Hunspell option names, to
-[`.cspell/hunspell.txt`](./.cspell/hunspell.txt).
+Pull requests are also spell checked. If the spell checker rejects a correct word, such as a Hunspell option name, add
+it to [`.cspell/hunspell.txt`](./.cspell/hunspell.txt).
 
 ## Releases
 
-[Release Please](https://github.com/googleapis/release-please) keeps a release pull request open with the next version
-and the changelog. Merging it creates a version tag and a GitHub Release.
+When there is something to release, [Release Please](https://github.com/googleapis/release-please) opens a pull request
+with the next version and the changelog, and keeps it up to date. Merging it creates a version tag and a GitHub Release.
 
 Pull requests are squash-merged, so the title of a pull request decides whether it leads to a release. Use `feat:` for
 new highlighting and `fix:` for a correction. Add `!`, as in `feat!:`, for a breaking change. Types such as `docs:` and
