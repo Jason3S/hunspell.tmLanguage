@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/Jason3S/hunspell.tmLanguage/compare/v1.0.0...v1.1.0) (2026-12-17)
+
+
+### Features
+
+* highlight all Hunspell options and dictionary fields ([#5](https://github.com/Jason3S/hunspell.tmLanguage/issues/5)) ([75e7315](https://github.com/Jason3S/hunspell.tmLanguage/commit/75e7315f8e9c4f7b76831717270808fbc9bc0ea4))
+
 ## 1.0.0 (2026-12-16)
 
 
