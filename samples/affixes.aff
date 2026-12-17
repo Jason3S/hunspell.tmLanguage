@@ -1,11 +1,3 @@
-# Flag and morphological aliases
-AF 2 # number of aliases
-AF AB # 1
-AF A # 2
-AM 2
-AM po:noun is:plur
-AM po:verb
-
 # Prefixes
 PFX A Y 2
 PFX A 0 re .
@@ -26,3 +18,8 @@ SFX D 0 /A .
 # Separated by tabs
 SFX	C	N	1
 SFX	C	0	s/AB	[^sx]	po:noun
+
+# Only a number on its own is a count, and only a separate # starts a comment
+SFX E Y 2
+SFX E Y 1's .
+SFX E 0 s . ts:a#b is:x # comment

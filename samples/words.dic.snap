@@ -15,32 +15,63 @@
 #    ^ keyword.operator
 #     ^^^^^ variable
 >a lot
-#^ string
+#^^^^^ string
 >in spite/A
-#^^ string
+#^^^^^^^^ string
+#        ^ keyword.operator
+#         ^ variable
 >km\/h
-#^^^ string
-#   ^ keyword.operator
-#    ^ variable
+#^^^^^ string
 >km\/h/A
-#^^^ string
-#   ^ keyword.operator
-#    ^^^ variable
+#^^^^^ string
+#     ^ keyword.operator
+#      ^ variable
 >/etc
+#^^^^ string
 >/etc/A
+#^^^^ string
+#    ^ keyword.operator
+#     ^ variable
 >1984
-#^^^^ constant.numeric
+#^^^^ string
 >1984/A
 #^^^^ string
 #    ^ keyword.operator
 #     ^ variable
 >sheep po:noun
 #^^^^^ string
+#      ^^ keyword.control
+#        ^ keyword.operator
+#         ^^^^ string
 >drink/B po:verb al:drank al:drunk
 #^^^^^ string
 #     ^ keyword.operator
 #      ^ variable
+#        ^^ keyword.control
+#          ^ keyword.operator
+#           ^^^^ string
+#                ^^ keyword.control
+#                  ^ keyword.operator
+#                   ^^^^^ string
+#                         ^^ keyword.control
+#                           ^ keyword.operator
+#                            ^^^^^ string
 >mouse/A	po:noun	al:mice
 #^^^^^ string
 #     ^ keyword.operator
 #      ^ variable
+#       	^^ keyword.control
+#       	  ^ keyword.operator
+#       	   ^^^^ string
+#       	       	^^ keyword.control
+#       	       	  ^ keyword.operator
+#       	       	   ^^^^ string
+>two  po:noun
+#^^^ string
+#     ^^ keyword.control
+#       ^ keyword.operator
+#        ^^^^ string
+>  po:noun
+#^^^^^^^^^ string
+>x abc:d
+#^^^^^^^ string

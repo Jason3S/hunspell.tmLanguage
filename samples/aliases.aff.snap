@@ -1,0 +1,71 @@
+># With aliases, the flags after a slash and the fields are line numbers
+#^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>FLAG num
+#^^^^ keyword
+#     ^^^ string
+>AF 3 # number of aliases
+#^^ keyword
+#   ^ constant.numeric
+#     ^^^^^^^^^^^^^^^^^^^ comment.line
+>AF 101,102 # 1
+#^^ keyword
+#   ^^^^^^^ variable
+#           ^^^ comment.line
+>AF 101 # 2
+#^^ keyword
+#   ^^^ constant.numeric
+#       ^^^ comment.line
+>AF 102
+#^^ keyword
+#   ^^^ constant.numeric
+>AM 4
+#^^ keyword
+#   ^ constant.numeric
+>AM po:noun is:plur
+#^^ keyword
+#   ^^ keyword.control
+#     ^ keyword.operator
+#      ^^^^ string
+#           ^^ keyword.control
+#             ^ keyword.operator
+#              ^^^^ string
+>AM po:verb # 2
+#^^ keyword
+#   ^^ keyword.control
+#     ^ keyword.operator
+#      ^^^^ string
+#           ^^^ comment.line
+>AM 2-3 po:noun
+#^^ keyword
+#       ^^ keyword.control
+#         ^ keyword.operator
+#          ^^^^ string
+>AM po:a#b # 4
+#^^ keyword
+#   ^^ keyword.control
+#     ^ keyword.operator
+#      ^^^ string
+#          ^^^ comment.line
+>
+>SFX 101 Y 2
+#^^^ keyword
+#    ^^^ variable
+#        ^ constant
+#          ^ constant.numeric
+>SFX 101 0 s/3 . 1
+#^^^ keyword
+#    ^^^ variable
+#        ^ string
+#          ^ string
+#           ^ keyword.operator
+#            ^ variable
+#              ^ constant.regexp
+#                ^ constant.numeric
+>SFX 101 0 ed . 2 # comment
+#^^^ keyword
+#    ^^^ variable
+#        ^ string
+#          ^^ string
+#             ^ constant.regexp
+#               ^ constant.numeric
+#                 ^^^^^^^^^ comment.line

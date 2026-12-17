@@ -13,13 +13,16 @@
 >
 >COMPOUNDRULE 3
 #^^^^^^^^^^^^ keyword
+#             ^ constant.numeric
 >COMPOUNDRULE n*1t
 #^^^^^^^^^^^^ keyword
+#             ^^^^ constant.regexp
 >COMPOUNDRULE #*0{
 #^^^^^^^^^^^^ keyword
-#             ^^^^ comment.line
+#             ^^^^ constant.regexp
 >COMPOUNDRULE (aa)?(bb)*
 #^^^^^^^^^^^^ keyword
+#             ^^^^^^^^^^ constant.regexp
 >
 >COMPOUNDMIN 2
 #^^^^^^^^^^^ keyword
@@ -40,6 +43,8 @@
 #^^^^^^^^^^^ keyword
 #            ^ variable
 >COMPOUNDROOT R
+#^^^^^^^^^^^^ keyword
+#             ^ variable
 >ONLYINCOMPOUND O
 #^^^^^^^^^^^^^^ keyword
 #               ^ variable
@@ -51,10 +56,22 @@
 #                   ^ variable
 #                     ^^^^^^^^^ comment.line
 >COMPOUNDMORESUFFIXES
+#^^^^^^^^^^^^^^^^^^^^ keyword
 >COMPOUNDSYLLABLE 6 aáeéiíoóuú
+#^^^^^^^^^^^^^^^^ keyword
+#                 ^ constant.numeric
+#                   ^^^^^^^^^^ string
+>COMPOUNDSYLLABLE 6 a#b # comment
+#^^^^^^^^^^^^^^^^ keyword
+#                 ^ constant.numeric
+#                   ^^^ string
+#                       ^^^^^^^^^ comment.line
 >SYLLABLENUM klmc
+#^^^^^^^^^^^ keyword
+#            ^^^^ variable
 >FORCEUCASE U
 #^^^^^^^^^^ keyword
+#           ^ variable
 >
 >CHECKCOMPOUNDDUP
 #^^^^^^^^^^^^^^^^ keyword
@@ -67,10 +84,12 @@
 >SIMPLIFIEDTRIPLE
 #^^^^^^^^^^^^^^^^ keyword
 >CHECKNUM
+#^^^^^^^^ keyword
 >
->CHECKCOMPOUNDPATTERN 3
+>CHECKCOMPOUNDPATTERN 5 # number of patterns
 #^^^^^^^^^^^^^^^^^^^^ keyword
 #                     ^ constant.numeric
+#                       ^^^^^^^^^^^^^^^^^^^^ comment.line
 >CHECKCOMPOUNDPATTERN o b
 #^^^^^^^^^^^^^^^^^^^^ keyword
 #                     ^ string
@@ -87,3 +106,13 @@
 #^^^^^^^^^^^^^^^^^^^^ keyword
 #                     ^ string
 #                       ^ string
+#                         ^ string
+>CHECKCOMPOUNDPATTERN 0 b
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ string
+#                       ^ string
+>CHECKCOMPOUNDPATTERN o b # comment
+#^^^^^^^^^^^^^^^^^^^^ keyword
+#                     ^ string
+#                       ^ string
+#                         ^^^^^^^^^ comment.line
