@@ -35,27 +35,13 @@ https://raw.githubusercontent.com/Jason3S/hunspell.tmLanguage/<tag>/aff.tmLangua
 You need Node.js 22.18.0 or later. It is used only for development.
 
 ```sh
-npm ci              # install the development tools
-npm test            # compare the highlighting with the snapshots
-npm run caret:check # compare the highlighting with the caret files
-npm run typecheck   # check the types in the test code
+npm ci   # install the development tools
+npm test # compare the highlighting with the caret files
 ```
 
-The tests highlight each file in [`samples`](./samples) and compare the result with the `.snap` file next to it. A
-snapshot shows the scopes below the text they apply to:
-
-```text
->PFX A 0 re .
-#^^^ keyword
-#    ^ variable
-#      ^ string
-#        ^^ string
-#           ^ constant.regexp
-```
-
-Each sample also has a `.caret` file, written by
+Each sample in [`samples`](./samples) has a `.caret` file next to it, written by
 [`tmlanguage-to-caret`](https://github.com/streetsidesoftware/toolbox/tree/main/packages/tmlanguage-to-caret). It shows
-the same scopes, and repeats the source line after every three marks:
+the scopes below the text they apply to, and repeats the source line after every three marks:
 
 ```text
 > PFX A 0 re .
@@ -70,14 +56,13 @@ the same scopes, and repeats the source line after every three marks:
 To change a grammar or add a sample:
 
 1. Edit the grammar, or add an `.aff` or `.dic` file to `samples`.
-2. Update the snapshots and the caret files:
+2. Update the caret files:
 
    ```sh
    npm run test:update
-   npm run caret:write
    ```
 
-3. Check that the changes to the `.snap` and `.caret` files are what you expect, and commit them with your change.
+3. Check that the changes to the `.caret` files are what you expect, and commit them with your change.
 
 Pull requests are also spell checked. If the spell checker rejects a correct word, such as a Hunspell option name, add
 it to [`.cspell/hunspell.txt`](./.cspell/hunspell.txt).

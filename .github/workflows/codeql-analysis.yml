@@ -29,7 +29,6 @@ jobs:
       matrix:
         language:
           - actions # the workflows in .github/workflows
-          - javascript-typescript
 
     steps:
       - uses: actions/checkout@v7

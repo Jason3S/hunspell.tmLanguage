@@ -9,23 +9,15 @@
     "url": "git+https://github.com/Jason3S/hunspell.tmLanguage.git"
   },
   "scripts": {
-    "test": "node --test \"test/**/*.test.mts\"",
-    "test:update": "node --test --test-update-snapshots \"test/**/*.test.mts\"",
-    "typecheck": "tsc",
+    "test": "npm run caret:aff -- --check && npm run caret:dic -- --check",
+    "test:update": "npm run caret:aff -- --write && npm run caret:dic -- --write",
     "caret:aff": "tmlanguage-to-caret aff.tmLanguage.json \"samples/**/*.aff\"",
-    "caret:dic": "tmlanguage-to-caret dic.tmLanguage.json \"samples/**/*.dic\"",
-    "caret:check": "npm run caret:aff -- --check && npm run caret:dic -- --check",
-    "caret:write": "npm run caret:aff -- --write && npm run caret:dic -- --write"
+    "caret:dic": "tmlanguage-to-caret dic.tmLanguage.json \"samples/**/*.dic\""
   },
   "engines": {
     "node": ">=22.18.0"
   },
   "devDependencies": {
-    "@streetsidesoftware/test-each": "^1.2.0",
-    "@streetsidesoftware/tmlanguage-to-caret": "^1.1.0",
-    "@types/node": "^24.19.5",
-    "typescript": "^7.0.2",
-    "vscode-oniguruma": "^2.0.1",
-    "vscode-textmate": "^9.4.1"
+    "@streetsidesoftware/tmlanguage-to-caret": "^1.1.0"
   }
 }
