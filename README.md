@@ -15,9 +15,6 @@ Install the
 [Hunspell extension](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.hunspell). It includes both
 grammars, so you don't need anything from this repository.
 
-The extension's source is in
-[vscode-cspell-dict-extensions](https://github.com/streetsidesoftware/vscode-cspell-dict-extensions/tree/main/extensions/hunspell-syntax).
-
 ## Use the grammars in another project
 
 Install the [npm package](https://www.npmjs.com/package/hunspell.tmlanguage):
@@ -70,15 +67,3 @@ To change a grammar or add a sample:
 
 Pull requests are also spell checked. If the spell checker rejects a correct word, such as a Hunspell option name, add
 it to [`.cspell/hunspell.txt`](./.cspell/hunspell.txt).
-
-## Releases
-
-When there is something to release, [Release Please](https://github.com/googleapis/release-please) opens a pull request
-with the next version and the changelog, and keeps it up to date. Merging it creates a version tag and a GitHub Release,
-and publishes the package to npm.
-
-Pull requests are squash-merged, so the title of a pull request decides whether it leads to a release. Use `feat:` for
-new highlighting and `fix:` for a correction. Add `!`, as in `feat!:`, for a breaking change. Types such as `docs:` and
-`test:` don't lead to a release.
-
-The VS Code extension copies the grammars from the latest release, so a change reaches it only after a release here.
