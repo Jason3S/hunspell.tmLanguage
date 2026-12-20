@@ -12,11 +12,6 @@ updates:
       dev-dependencies:
         patterns:
           - '*'
-    ignore:
-      # Stay on the major version of Node.js that test.yml uses.
-      - dependency-name: '@types/node'
-        update-types:
-          - version-update:semver-major
 
   - package-ecosystem: 'github-actions'
     directory: '/'
