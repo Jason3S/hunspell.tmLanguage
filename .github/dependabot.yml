@@ -6,11 +6,6 @@ updates:
     directory: '/'
     schedule:
       interval: weekly
-    # New versions wait two days, as in `.npmrc`. Security updates don't wait.
-    #
-    # An `exclude` list has no effect here: Dependabot ignores it for npm when `.npmrc` sets `min-release-age`.
-    cooldown:
-      default-days: 2
     commit-message:
       prefix: chore
     groups:
@@ -27,8 +22,6 @@ updates:
     directory: '/'
     schedule:
       interval: weekly
-    cooldown:
-      default-days: 2
     commit-message:
       prefix: chore
     groups:
