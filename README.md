@@ -20,11 +20,15 @@ The extension's source is in
 
 ## Use the grammars in another project
 
-Copy the two `.tmLanguage.json` files from the
-[latest release](https://github.com/Jason3S/hunspell.tmLanguage/releases/latest). They are in its source code archive.
-The grammars are not published to npm.
+Install the [npm package](https://www.npmjs.com/package/hunspell.tmlanguage):
 
-To download a single file, replace `<tag>` in this URL with a release tag, such as `v1.0.0`:
+```sh
+npm install hunspell.tmlanguage
+```
+
+It contains the two grammars, `aff.tmLanguage.json` and `dic.tmLanguage.json`.
+
+To download a single file without npm, replace `<tag>` in this URL with a release tag, such as `v1.0.0`:
 
 ```text
 https://raw.githubusercontent.com/Jason3S/hunspell.tmLanguage/<tag>/aff.tmLanguage.json
@@ -32,7 +36,7 @@ https://raw.githubusercontent.com/Jason3S/hunspell.tmLanguage/<tag>/aff.tmLangua
 
 ## Work on the grammars
 
-You need Node.js 22.18.0 or later. It is used only for development.
+You need Node.js 26. It is used only for development.
 
 ```sh
 npm ci   # install the development tools
@@ -70,7 +74,8 @@ it to [`.cspell/hunspell.txt`](./.cspell/hunspell.txt).
 ## Releases
 
 When there is something to release, [Release Please](https://github.com/googleapis/release-please) opens a pull request
-with the next version and the changelog, and keeps it up to date. Merging it creates a version tag and a GitHub Release.
+with the next version and the changelog, and keeps it up to date. Merging it creates a version tag and a GitHub Release,
+and publishes the package to npm.
 
 Pull requests are squash-merged, so the title of a pull request decides whether it leads to a release. Use `feat:` for
 new highlighting and `fix:` for a correction. Add `!`, as in `feat!:`, for a breaking change. Types such as `docs:` and

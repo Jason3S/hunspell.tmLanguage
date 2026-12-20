@@ -1,21 +1,37 @@
 {
   "name": "hunspell.tmlanguage",
   "version": "1.1.0",
-  "private": true,
   "description": "TextMate grammars for Hunspell .aff and .dic files",
+  "keywords": [
+    "Hunspell",
+    "tmlanguage"
+  ],
+  "author": "Jason Dent",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Jason3S/hunspell.tmLanguage.git"
   },
+  "bugs": {
+    "url": "https://github.com/Jason3S/hunspell.tmLanguage/issues"
+  },
+  "homepage": "https://github.com/Jason3S/hunspell.tmLanguage#readme",
+  "files": [
+    "aff.tmLanguage.json",
+    "dic.tmLanguage.json"
+  ],
   "scripts": {
     "test": "npm run caret:aff -- --check && npm run caret:dic -- --check",
     "test:update": "npm run caret:aff -- --write && npm run caret:dic -- --write",
     "caret:aff": "tmlanguage-to-caret aff.tmLanguage.json \"samples/**/*.aff\"",
     "caret:dic": "tmlanguage-to-caret dic.tmLanguage.json \"samples/**/*.dic\""
   },
-  "engines": {
-    "node": ">=22.18.0"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.x",
+      "onFail": "warn"
+    }
   },
   "devDependencies": {
     "@streetsidesoftware/tmlanguage-to-caret": "^1.1.0"
