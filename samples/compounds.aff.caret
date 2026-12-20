@@ -1,0 +1,127 @@
+---
+source: compounds.aff
+grammar: source.hunspell.aff
+---
+> BREAK 3
+# ^^^^^ keyword
+#       ^ constant.numeric
+> BREAK -
+# ^^^^^ keyword
+#       ^ constant.regexp
+> BREAK ^-
+# ^^^^^ keyword
+#       ^^ constant.regexp
+> BREAK -$
+# ^^^^^ keyword
+#       ^^ constant.regexp
+>
+> COMPOUNDRULE 3
+# ^^^^^^^^^^^^ keyword
+#              ^ constant.numeric
+> COMPOUNDRULE n*1t
+# ^^^^^^^^^^^^ keyword
+#              ^^^^ constant.regexp
+> COMPOUNDRULE #*0{
+# ^^^^^^^^^^^^ keyword
+#              ^^^^ constant.regexp
+> COMPOUNDRULE (aa)?(bb)*
+# ^^^^^^^^^^^^ keyword
+#              ^^^^^^^^^^ constant.regexp
+>
+> COMPOUNDMIN 2
+# ^^^^^^^^^^^ keyword
+#             ^ constant.numeric
+> COMPOUNDWORDMAX 3
+# ^^^^^^^^^^^^^^^ keyword
+#                 ^ constant.numeric
+> COMPOUNDFLAG A
+# ^^^^^^^^^^^^ keyword
+#              ^ variable
+> COMPOUNDBEGIN B
+# ^^^^^^^^^^^^^ keyword
+#               ^ variable
+> COMPOUNDMIDDLE M
+# ^^^^^^^^^^^^^^ keyword
+#                ^ variable
+> COMPOUNDEND E
+# ^^^^^^^^^^^ keyword
+#             ^ variable
+> COMPOUNDROOT R
+# ^^^^^^^^^^^^ keyword
+#              ^ variable
+> ONLYINCOMPOUND O
+# ^^^^^^^^^^^^^^ keyword
+#                ^ variable
+> COMPOUNDPERMITFLAG P
+# ^^^^^^^^^^^^^^^^^^ keyword
+#                    ^ variable
+> COMPOUNDFORBIDFLAG F # comment
+# ^^^^^^^^^^^^^^^^^^ keyword
+#                    ^ variable
+#                      ^^^^^^^^^ comment.line
+> COMPOUNDMORESUFFIXES
+# ^^^^^^^^^^^^^^^^^^^^ keyword
+> COMPOUNDSYLLABLE 6 aáeéiíoóuú
+# ^^^^^^^^^^^^^^^^ keyword
+#                  ^ constant.numeric
+#                    ^^^^^^^^^^ string
+> COMPOUNDSYLLABLE 6 a#b # comment
+# ^^^^^^^^^^^^^^^^ keyword
+#                  ^ constant.numeric
+#                    ^^^ string
+^ COMPOUNDSYLLABLE 6 a#b # comment
+#                        ^^^^^^^^^ comment.line
+> SYLLABLENUM klmc
+# ^^^^^^^^^^^ keyword
+#             ^^^^ variable
+> FORCEUCASE U
+# ^^^^^^^^^^ keyword
+#            ^ variable
+>
+> CHECKCOMPOUNDDUP
+# ^^^^^^^^^^^^^^^^ keyword
+> CHECKCOMPOUNDREP
+# ^^^^^^^^^^^^^^^^ keyword
+> CHECKCOMPOUNDCASE
+# ^^^^^^^^^^^^^^^^^ keyword
+> CHECKCOMPOUNDTRIPLE
+# ^^^^^^^^^^^^^^^^^^^ keyword
+> SIMPLIFIEDTRIPLE
+# ^^^^^^^^^^^^^^^^ keyword
+> CHECKNUM
+# ^^^^^^^^ keyword
+>
+> CHECKCOMPOUNDPATTERN 5 # number of patterns
+# ^^^^^^^^^^^^^^^^^^^^ keyword
+#                      ^ constant.numeric
+#                        ^^^^^^^^^^^^^^^^^^^^ comment.line
+> CHECKCOMPOUNDPATTERN o b
+# ^^^^^^^^^^^^^^^^^^^^ keyword
+#                      ^ string
+#                        ^ string
+> CHECKCOMPOUNDPATTERN o/X b/Y
+# ^^^^^^^^^^^^^^^^^^^^ keyword
+#                      ^ string
+#                       ^ keyword.operator
+^ CHECKCOMPOUNDPATTERN o/X b/Y
+#                        ^ variable
+#                          ^ string
+#                           ^ keyword.operator
+^ CHECKCOMPOUNDPATTERN o/X b/Y
+#                            ^ variable
+> CHECKCOMPOUNDPATTERN o b z
+# ^^^^^^^^^^^^^^^^^^^^ keyword
+#                      ^ string
+#                        ^ string
+^ CHECKCOMPOUNDPATTERN o b z
+#                          ^ string
+> CHECKCOMPOUNDPATTERN 0 b
+# ^^^^^^^^^^^^^^^^^^^^ keyword
+#                      ^ string
+#                        ^ string
+> CHECKCOMPOUNDPATTERN o b # comment
+# ^^^^^^^^^^^^^^^^^^^^ keyword
+#                      ^ string
+#                        ^ string
+^ CHECKCOMPOUNDPATTERN o b # comment
+#                          ^^^^^^^^^ comment.line
