@@ -1,0 +1,160 @@
+---
+source: affixes.aff
+grammar: source.hunspell.aff
+---
+> # Prefixes
+# ^^^^^^^^^^ comment.line
+> PFX A Y 2
+# ^^^ keyword
+#     ^ variable
+#       ^ constant
+^ PFX A Y 2
+#         ^ constant.numeric
+> PFX A 0 re .
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ PFX A 0 re .
+#         ^^ string
+#            ^ constant.regexp
+> PFX A 0 un/B . ds:un
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ PFX A 0 un/B . ds:un
+#         ^^ string
+#           ^ keyword.operator
+#            ^ variable
+^ PFX A 0 un/B . ds:un
+#              ^ constant.regexp
+#                ^^ keyword.control
+#                  ^ keyword.operator
+^ PFX A 0 un/B . ds:un
+#                   ^^ string
+>
+> # Suffixes
+# ^^^^^^^^^^ comment.line
+> SFX B Y 4
+# ^^^ keyword
+#     ^ variable
+#       ^ constant
+^ SFX B Y 4
+#         ^ constant.numeric
+> SFX B 0 ed [^y]
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX B 0 ed [^y]
+#         ^^ string
+#            ^^^^ constant.regexp
+> SFX B y ied y # try -> tried
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX B y ied y # try -> tried
+#         ^^^ string
+#             ^ constant.regexp
+#               ^^^^^^^^^^^^^^ comment.line
+> SFX B e ing/A [^eio]e is:gerund ts:ing
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX B e ing/A [^eio]e is:gerund ts:ing
+#         ^^^ string
+#            ^ keyword.operator
+#             ^ variable
+^ SFX B e ing/A [^eio]e is:gerund ts:ing
+#               ^^^^^^^ constant.regexp
+#                       ^^ keyword.control
+#                         ^ keyword.operator
+^ SFX B e ing/A [^eio]e is:gerund ts:ing
+#                          ^^^^^^ string
+#                                 ^^ keyword.control
+#                                   ^ keyword.operator
+^ SFX B e ing/A [^eio]e is:gerund ts:ing
+#                                    ^^^ string
+> SFX B 0 0 .
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX B 0 0 .
+#         ^ string
+#           ^ constant.regexp
+>
+> # Without a condition, or with only flags as the affix
+# ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+> SFX D Y 2
+# ^^^ keyword
+#     ^ variable
+#       ^ constant
+^ SFX D Y 2
+#         ^ constant.numeric
+> SFX D 0 s
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX D 0 s
+#         ^ string
+> SFX D 0 /A .
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX D 0 /A .
+#         ^ keyword.operator
+#          ^ variable
+#            ^ constant.regexp
+>
+> # Separated by tabs
+# ^^^^^^^^^^^^^^^^^^^ comment.line
+> SFX C   N   1
+# ^^^ keyword
+#     ^ variable
+#         ^ constant
+^ SFX C   N   1
+#             ^ constant.numeric
+> SFX C   0   s/AB    [^sx]   po:noun
+# ^^^ keyword
+#     ^ variable
+#         ^ string
+^ SFX C   0   s/AB    [^sx]   po:noun
+#             ^ string
+#              ^ keyword.operator
+#               ^^ variable
+^ SFX C   0   s/AB    [^sx]   po:noun
+#                     ^^^^^ constant.regexp
+#                             ^^ keyword.control
+#                               ^ keyword.operator
+^ SFX C   0   s/AB    [^sx]   po:noun
+#                                ^^^^ string
+>
+> # Only a number on its own is a count, and only a separate # starts a comment
+# ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+> SFX E Y 2
+# ^^^ keyword
+#     ^ variable
+#       ^ constant
+^ SFX E Y 2
+#         ^ constant.numeric
+> SFX E Y 1's .
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX E Y 1's .
+#         ^^^ string
+#             ^ constant.regexp
+> SFX E 0 s . ts:a#b is:x # comment
+# ^^^ keyword
+#     ^ variable
+#       ^ string
+^ SFX E 0 s . ts:a#b is:x # comment
+#         ^ string
+#           ^ constant.regexp
+#             ^^ keyword.control
+^ SFX E 0 s . ts:a#b is:x # comment
+#               ^ keyword.operator
+#                ^^^ string
+#                    ^^ keyword.control
+^ SFX E 0 s . ts:a#b is:x # comment
+#                      ^ keyword.operator
+#                       ^ string
+#                         ^^^^^^^^^ comment.line

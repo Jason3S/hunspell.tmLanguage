@@ -1,0 +1,171 @@
+---
+source: options.aff
+grammar: source.hunspell.aff
+---
+> # Options that apply to the whole dictionary
+# ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+> SET UTF-8
+# ^^^ keyword
+#     ^^^^^ string
+> FLAG UTF-8
+# ^^^^ keyword
+#      ^^^^^ string
+> LANG en_US
+# ^^^^ keyword
+#      ^^^^^ string
+> VERSION 1.0 (2026-12-16) #7
+# ^^^^^^^ keyword
+#         ^^^^^^^^^^^^^^^^^^^ string
+> COMPLEXPREFIXES
+# ^^^^^^^^^^^^^^^ keyword
+> IGNORE '
+# ^^^^^^ keyword
+#        ^ string
+> WORDCHARS 0123456789'
+# ^^^^^^^^^ keyword
+#           ^^^^^^^^^^^ string
+> FULLSTRIP
+# ^^^^^^^^^ keyword
+> CHECKSHARPS
+# ^^^^^^^^^^^ keyword
+>
+> # Suggestions
+# ^^^^^^^^^^^^^ comment.line
+> KEY qwertyuiop|asdfghjkl|zxcvbnm
+# ^^^ keyword
+#     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ string
+> TRY esianrtolcdugmphbyfvkwz # the most common letters first
+# ^^^ keyword
+#     ^^^^^^^^^^^^^^^^^^^^^^^ string
+#                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+> NOSUGGEST !
+# ^^^^^^^^^ keyword
+#           ^ variable
+> NONGRAMSUGGEST ~
+# ^^^^^^^^^^^^^^ keyword
+#                ^ variable
+> MAXCPDSUGS 3
+# ^^^^^^^^^^ keyword
+#            ^ constant.numeric
+> MAXNGRAMSUGS 4
+# ^^^^^^^^^^^^ keyword
+#              ^ constant.numeric
+> MAXDIFF 5
+# ^^^^^^^ keyword
+#         ^ constant.numeric
+> ONLYMAXDIFF
+# ^^^^^^^^^^^ keyword
+> NOSPLITSUGS
+# ^^^^^^^^^^^ keyword
+> SUGSWITHDOTS
+# ^^^^^^^^^^^^ keyword
+> WARN W
+# ^^^^ keyword
+#      ^ variable
+> FORBIDWARN
+# ^^^^^^^^^^ keyword
+>
+> REP 4 # number of replacements
+# ^^^ keyword
+#     ^ constant.numeric
+#       ^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+> REP f ph
+# ^^^ keyword
+#     ^ string
+#       ^^ string
+> REP ^alot$ a_lot
+# ^^^ keyword
+#     ^^^^^^ string
+#            ^^^^^ string
+> REP tion$ shun
+# ^^^ keyword
+#     ^^^^^ string
+#           ^^^^ string
+> REP 1 one
+# ^^^ keyword
+#     ^ string
+#       ^^^ string
+>
+> MAP 3
+# ^^^ keyword
+#     ^ constant.numeric
+> MAP aáà
+# ^^^ keyword
+#     ^^^ string
+> MAP ß(ss)
+# ^^^ keyword
+#     ^^^^^ string
+> MAP 1¹
+# ^^^ keyword
+#     ^^ string
+>
+> PHONE 2
+# ^^^^^ keyword
+#       ^ constant.numeric
+> PHONE AH(AEIOUY)-^ *H
+# ^^^^^ keyword
+#       ^^^^^^^^^^^^ string
+#                    ^^ string
+> PHONE GH _
+# ^^^^^ keyword
+#       ^^ string
+#          ^ string
+>
+> # Flags with a special meaning
+# ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+> CIRCUMFIX X
+# ^^^^^^^^^ keyword
+#           ^ variable
+> FORBIDDENWORD *
+# ^^^^^^^^^^^^^ keyword
+#               ^ variable
+> KEEPCASE K
+# ^^^^^^^^ keyword
+#          ^ variable
+> NEEDAFFIX N
+# ^^^^^^^^^ keyword
+#           ^ variable
+> SUBSTANDARD S
+# ^^^^^^^^^^^ keyword
+#             ^ variable
+> LEMMA_PRESENT L
+# ^^^^^^^^^^^^^ keyword
+#               ^ variable
+> PSEUDOROOT P
+# ^^^^^^^^^^ keyword
+#            ^ variable
+>
+> ICONV 1
+# ^^^^^ keyword
+#       ^ constant.numeric
+> ICONV ’ '
+# ^^^^^ keyword
+#       ^ string
+#         ^ string
+> OCONV 1
+# ^^^^^ keyword
+#       ^ constant.numeric
+> OCONV ' ’
+# ^^^^^ keyword
+#       ^ string
+#         ^ string
+>
+> # Highlighted before the value is typed
+# ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+> MAXDIFF
+# ^^^^^^^ keyword
+> WARN
+# ^^^^ keyword
+>
+> # Options are highlighted when they are indented
+# ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ comment.line
+>   SET UTF-8
+#   ^^^ keyword
+#       ^^^^^ string
+>     REP f ph
+#     ^^^ keyword
+#         ^ string
+#           ^^ string
+>   WARN W
+#   ^^^^ keyword
+#        ^ variable
