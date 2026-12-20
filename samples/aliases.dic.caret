@@ -1,0 +1,18 @@
+---
+source: aliases.dic
+grammar: source.hunspell.dic
+---
+> 3
+# ^ constant.numeric
+> hello
+# ^^^^^ string
+> try/1   2
+# ^^^ string
+#    ^ keyword.operator
+#     ^ variable
+^ try/1   2
+#         ^ constant.numeric
+> work/2
+# ^^^^ string
+#     ^ keyword.operator
+#      ^ variable
